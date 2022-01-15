@@ -3,12 +3,12 @@
   "version": "0.0.1",
   "private": true,
   "scripts": {
-    "start": "node node_modules/react-native/local-cli/cli.js start",
+    "start": "node init && node node_modules/react-native/local-cli/cli.js start",
     "android": "node node_modules/react-native/local-cli/cli.js run-android",
     "ios": "node node_modules/react-native/local-cli/cli.js run-ios",
     "test": "jest",
-    "start:web": "webpack-dev-server --mode development --open --hot --config ./webpack/webpack.config.js",
-    "build:web": "webpack --mode production --config ./webpack/webpack.prod.js",
+    "start:web": "node init && webpack-dev-server --mode development --open --hot --config ./webpack/webpack.config.js",
+    "build:web": "node init && webpack --mode production --config ./webpack/webpack.prod.js",
     "lint": "eslint ./ --ext .jsx --ext .js"
   },
   "dependencies": {
